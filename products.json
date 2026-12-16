@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "MASHUP PROJECT VOL. 01",
+    "category": "Project FLM",
+    "price": 25000,
+    "description": "Project FLM mashup siap edit.",
+    "preview": "",
+    "cover": "FLM 01",
+    "active": true
+  },
+  {
+    "id": 2,
+    "name": "DJ DROP PRESET",
+    "category": "Preset",
+    "price": 15000,
+    "description": "Preset untuk membentuk karakter drop.",
+    "preview": "",
+    "cover": "DROP",
+    "active": true
+  },
+  {
+    "id": 3,
+    "name": "VOCAL CHOP SAMPLE",
+    "category": "Sample Pack",
+    "price": 12000,
+    "description": "Sample vocal chop untuk remix dan mashup.",
+    "preview": "",
+    "cover": "VOCAL",
+    "active": true
+  }
+]
