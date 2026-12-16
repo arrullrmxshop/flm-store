@@ -1,0 +1,15 @@
+{
+  "name": "flm-store",
+  "version": "1.0.0",
+  "description": "Toko digital bahan FL Mobile Studio dengan admin dashboard dan pembayaran QRIS manual",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.21.2",
+    "express-session": "^1.18.1",
+    "multer": "^1.4.5-lts.1"
+  }
+}
