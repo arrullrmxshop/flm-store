@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FLM STORE — Bahan FL Mobile Studio</title><link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header><div class="nav"><a class="logo" href="/">FLM<span> STORE.</span></a><nav><a href="#produk">Produk</a><a href="#cara">Cara Order</a><a href="/admin">Admin</a></nav><button class="btn small" id="openCart">🛒 <span id="cartCount">0</span></button></div></header>
+<main>
+<section class="hero"><span class="eyebrow">FL MOBILE STUDIO • DIGITAL STORE</span><h1>Bikin sound kamu<br>makin <em>berkarakter.</em></h1><p>Temukan project FLM, preset, dan sample pack. Dengarkan preview sound sebelum memesan.</p><a class="btn" href="#produk">Jelajahi Produk ↓</a><div class="hero-mark">FLM</div></section>
+<section id="produk"><div class="section-title"><div><span class="eyebrow">KOLEKSI TERBARU</span><h2>Produk pilihan</h2></div><div class="filters"><button class="chip active" data-filter="Semua">Semua</button><button class="chip" data-filter="Project FLM">Project FLM</button><button class="chip" data-filter="Preset">Preset</button><button class="chip" data-filter="Sample Pack">Sample Pack</button></div></div><div class="grid" id="products"><p class="muted">Memuat produk...</p></div></section>
+<section class="steps" id="cara"><div><b>🎧 Dengarkan</b><span>Putar preview audio pada produk.</span></div><div><b>🛒 Pilih produk</b><span>Masukkan pilihanmu ke keranjang.</span></div><div><b>💳 Bayar QRIS</b><span>Scan QRIS lalu kirim bukti pembayaran ke admin.</span></div></section>
+</main><footer>© <span id="year"></span> FLM STORE • Digital product for FL Mobile Studio</footer>
+
+<div class="overlay" id="cartModal"><div class="modal"><div class="modal-head"><h3>Keranjang & Checkout</h3><button class="x" data-close="cartModal">×</button></div><div id="cartLines"></div><div class="total"><span>Total pesanan</span><b id="cartTotal">Rp0</b></div>
+<form id="checkoutForm" class="form"><label>Nama<input name="customer" required placeholder="Nama kamu"></label><label>Nomor WhatsApp<input name="whatsapp" required placeholder="08xxxxxxxxxx"></label><label>Catatan (opsional)<textarea name="note" placeholder="Catatan pesanan"></textarea></label><button class="btn full" type="submit">Buat Pesanan & Lihat QRIS</button></form></div></div>
+<div class="overlay" id="qrisModal"><div class="modal"><div class="modal-head"><h3>Pembayaran QRIS</h3><button class="x" data-close="qrisModal">×</button></div><div class="qris-box"><div class="qris-placeholder">QRIS<br><small>Pasang gambar QRIS toko</small></div><p class="muted">Scan QRIS resmi toko melalui aplikasi pembayaran. Setelah membayar, kirim bukti transfer kepada admin.</p><div id="paymentSummary"></div><p class="warning">Status pembayaran akan diperiksa admin secara manual. Jangan mengirim bukti pembayaran palsu.</p><button class="btn full" id="sendProof">Kirim detail pesanan ke WhatsApp admin</button></div></div></div>
+<div class="toast" id="toast"></div><script src="/app.js"></script>
+</body></html>
